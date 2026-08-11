@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Paris Whispers: 7 Days for Two</title>
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap');
     :root {
       --bg: #090811;
       --panel: #141226cc;
@@ -18,7 +19,7 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      font-family: "Manrope", "Segoe UI", sans-serif;
       color: var(--ink);
       background:
         radial-gradient(circle at 20% 20%, #2e1d5f 0 18%, transparent 40%),
@@ -41,8 +42,10 @@
 
     h1 {
       margin: 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
       font-size: clamp(2rem, 4vw, 3.2rem);
       letter-spacing: 0.06em;
+      font-weight: 700;
       text-shadow: 0 0 12px #9b6bff80;
     }
 
@@ -79,7 +82,14 @@
       box-shadow: 0 6px 20px #00000035;
     }
 
-    .card h3 { margin: 0 0 .5rem; color: var(--gold); }
+    .card h3 {
+      margin: 0 0 .5rem;
+      color: var(--gold);
+      font-family: "Cormorant Garamond", Georgia, serif;
+      letter-spacing: .04em;
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
     .card p { margin: 0; color: var(--muted); line-height: 1.45; }
 
     .day {
@@ -92,7 +102,10 @@
 
     .day h2 {
       margin: 0 0 .45rem;
+      font-family: "Cormorant Garamond", Georgia, serif;
       font-size: 1.1rem;
+      letter-spacing: .03em;
+      font-weight: 600;
       color: #ffdff3;
     }
 
