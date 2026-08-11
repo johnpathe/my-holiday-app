@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paris Whispers: 7 Days for Two</title>
+  <style>
+    :root {
+      --bg: #090811;
+      --panel: #141226cc;
+      --ink: #f7f4ff;
+      --muted: #b9b0d4;
+      --glow: #9b6bff;
+      --accent: #ff7ac6;
+      --gold: #ffd36e;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 20% 20%, #2e1d5f 0 18%, transparent 40%),
+        radial-gradient(circle at 80% 10%, #5e2348 0 16%, transparent 40%),
+        radial-gradient(circle at 50% 100%, #1e3a54 0 20%, transparent 45%),
+        var(--bg);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.6rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      letter-spacing: 0.06em;
+      text-shadow: 0 0 12px #9b6bff80;
+    }
+
+    .tagline {
+      margin: .8rem auto 0;
+      max-width: 760px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .budget {
+      display: inline-block;
+      margin-top: 1rem;
+      background: linear-gradient(90deg, #ff7ac633, #9b6bff33);
+      border: 1px solid #ffffff24;
+      border-radius: 999px;
+      padding: .45rem .9rem;
+      font-size: .95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+      margin: 1.3rem 0 1.6rem;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid #ffffff26;
+      border-radius: 16px;
+      padding: 1rem;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 6px 20px #00000035;
+    }
+
+    .card h3 { margin: 0 0 .5rem; color: var(--gold); }
+    .card p { margin: 0; color: var(--muted); line-height: 1.45; }
+
+    .day {
+      margin-top: .8rem;
+      padding: 1rem;
+      border-radius: 14px;
+      border: 1px solid #ffffff1f;
+      background: linear-gradient(180deg, #19162a, #121020);
+    }
+
+    .day h2 {
+      margin: 0 0 .45rem;
+      font-size: 1.1rem;
+      color: #ffdff3;
+    }
+
+    .day ul {
+      margin: .4rem 0 .65rem 1.05rem;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    .cost {
+      color: var(--gold);
+      font-weight: bold;
+      font-size: .95rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Paris Whispers ✦ 7 Days for Two</h1>
+      <p class="tagline">
+        A cooky little plan for lovers who want to float through Paris: velvet museums,
+        odd corners, candlelit dinners, and a few places that feel like secrets.
+      </p>
+      <div class="budget">Budget Target: <strong>$1500 AUD/day</strong> (about €900/day)</div>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Vibe</h3>
+        <p>Relaxed romance + culture, with less rushing and more wandering.</p>
+      </article>
+      <article class="card">
+        <h3>Big Icons</h3>
+        <p>Louvre, Orsay axis, and one Versailles-style grand day.</p>
+      </article>
+      <article class="card">
+        <h3>Hidden Gems</h3>
+        <p>Atelier des Lumières, village-feel streets, and unusual riverside zones.</p>
+      </article>
+      <article class="card">
+        <h3>Food Pattern</h3>
+        <p>1–2 splurges, mostly quality mid-range bistros and market lunches.</p>
+      </article>
+    </section>
+
+    <section class="day">
+      <h2>Day 1 — Velvet Landing, Left Bank Murmurs</h2>
+      <ul>
+        <li>Check in around Saint-Germain or Le Marais.</li>
+        <li>Luxembourg Gardens and a slow Seine stroll.</li>
+        <li>Bistro dinner with wine; sleep early.</li>
+      </ul>
+      <div class="cost">Estimated spend: €780–920</div>
+    </section>
+
+    <section class="day">
+      <h2>Day 2 — Gold Frames and River Light</h2>
+      <ul>
+        <li>Morning Louvre slot (pre-booked).</li>
+        <li>Tuileries and Orangerie at easy pace.</li>
+        <li>Sunset Seine cruise apéritif.</li>
+      </ul>
+      <div class="cost">Estimated spend: €850–980</div>
+    </section>
+
+    <section class="day">
+      <h2>Day 3 — Montmartre Backstreets + Romantic Oddities</h2>
+      <ul>
+        <li>Beyond the postcard routes: quiet Montmartre lanes.</li>
+        <li>Musée de Montmartre and nearby hidden-feeling cafés.</li>
+        <li>Nightcap in a candlelit wine bar.</li>
+      </ul>
+      <div class="cost">Estimated spend: €730–900</div>
+    </section>
+
+    <section class="day">
+      <h2>Day 4 — Canal Day + Secret Digital Art</h2>
+      <ul>
+        <li>Canal Saint-Martin wandering.</li>
+        <li>Atelier des Lumières immersive art experience.</li>
+        <li>Casual dinner in the 11th arrondissement.</li>
+      </ul>
+      <div class="cost">Estimated spend: €760–940</div>
+    </section>
+
+    <section class="day">
+      <h2>Day 5 — Versailles Pulse</h2>
+      <ul>
+        <li>Palace and gardens, or a garden-focused route with Trianon.</li>
+        <li>Return for a soft Paris night by the river.</li>
+      </ul>
+      <div class="cost">Estimated spend: €880–1,050</div>
+    </section>
+
+    <section class="day">
+      <h2>Day 6 — Le Marais, Courtyards, and Long Dinner</h2>
+      <ul>
+        <li>Picasso/Carnavalet style museum choice.</li>
+        <li>Village Saint-Paul lanes and Place des Vosges pause.</li>
+        <li>Modern French tasting menu (splurge night option).</li>
+      </ul>
+      <div class="cost">Estimated spend: €820–1,050</div>
+    </section>
+
+    <section class="day">
+      <h2>Day 7 — Final Spell</h2>
+      <ul>
+        <li>Rodin garden or Sainte-Chapelle.</li>
+        <li>Promenade Plantée style elevated walk.</li>
+        <li>Farewell dinner with Eiffel view from a quieter rooftop.</li>
+      </ul>
+      <div class="cost">Estimated spend: €800–1,000</div>
+    </section>
+
+    <footer>
+      Built for dreamy pacing, cultural sparkle, and budget-aware indulgence.
+    </footer>
+  </main>
+</body>
+</html>
